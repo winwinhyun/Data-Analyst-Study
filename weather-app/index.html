@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>날씨앱</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>날씨앱</h1>
+      <div class="search">
+        <input id="searchInput" type="text" placeholder="도시 또는 지역 검색" aria-label="도시 검색" />
+        <button id="searchBtn" aria-label="검색">검색</button>
+        <button id="locateBtn" aria-label="내 위치로">내 위치</button>
+      </div>
+    </header>
+
+    <main id="app" class="container">
+      <section id="status" class="status" role="status" aria-live="polite"></section>
+
+      <section id="result" class="result hidden">
+        <div class="location">
+          <h2 id="placeName">-</h2>
+          <p id="coords" class="coords">-</p>
+          <p id="updatedAt" class="updated">-</p>
+        </div>
+
+        <div class="current">
+          <div class="temp">
+            <span id="temperature">--</span>
+            <span class="unit">°C</span>
+          </div>
+          <div class="meta">
+            <span id="weatherCode">-</span>
+            <span>·</span>
+            <span>풍속 <span id="windspeed">-</span> m/s</span>
+            <span>·</span>
+            <span>습도 <span id="humidity">-</span>%</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>데이터: <a href="https://open-meteo.com/" target="_blank" rel="noreferrer noopener">Open‑Meteo</a></span>
+      <span> · </span>
+      <span>지도: <a href="https://nominatim.openstreetmap.org/" target="_blank" rel="noreferrer noopener">OSM/Nominatim</a></span>
+    </footer>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>
